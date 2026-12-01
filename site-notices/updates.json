@@ -14,6 +14,41 @@
         "title": "新增站点通知和功能更新记录",
         "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
       }
+    },
+    {
+      "id": "2023-04-16-expanded-map-markers",
+      "date": "2023-04-16",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "地图标记更新",
+        "summary": "补充客户地点，并为地图标记加入自定义图标与地点详情弹窗。"
+      },
+      "en": {
+        "title": "Updated map markers",
+        "summary": "Expanded the customer location data and added branded markers with location details."
+      },
+      "sourceCommits": [
+        "af7c92dbbdafd6c4eeee670a699633b0acc44d7d",
+        "a259c8af25c026942fe3f512ad3213d9f02424f0"
+      ]
+    },
+    {
+      "id": "2023-04-15-customer-map-launch",
+      "date": "2023-04-15",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "客户分布地图上线",
+        "summary": "用可缩放和移动的地图展示客户地点的地理分布。"
+      },
+      "en": {
+        "title": "Customer locations map launched",
+        "summary": "The first map displayed customer locations on a pannable, zoomable map."
+      },
+      "sourceCommits": [
+        "b188bd2f9627c52fcbaf27ccfe7a4d1cb6226cfb"
+      ]
     }
   ]
 }
